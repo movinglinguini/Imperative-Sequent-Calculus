@@ -1,0 +1,6 @@
+.agda-lib
+*.agdai
+*.hi
+*.o
+_build/
+dist/
